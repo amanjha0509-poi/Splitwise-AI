@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: "https://splitwise-ai-qk87.onrender.com/api",
 });
 
 // Automatically attach the JWT token to every request
